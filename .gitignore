@@ -1,0 +1,4 @@
+# filepath: .gitignore
+.env
+config.js
+secrets.json
