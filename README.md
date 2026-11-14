@@ -23,8 +23,8 @@ Image-text translation is also present in the source, but its request format and
 ## Local setup
 
 ```bash
-git clone https://github.com/ece-akdeniz/WA-Translator-Bot.git
-cd WA-Translator-Bot
+git clone https://github.com/ece-akdeniz/WhatsApp-Translator-Bot.git
+cd WhatsApp-Translator-Bot
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
